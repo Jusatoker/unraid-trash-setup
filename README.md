@@ -36,7 +36,7 @@ A standalone Bash script with integrated Flask web GUI for automating the setup 
 
 1. **Download the script:**
    ```bash
-   wget https://raw.githubusercontent.com/[USERNAME]/unraid-trash-setup/main/trash-setup.sh
+   wget https://raw.githubusercontent.com/jusatoker/unraid-trash-setup/main/trash-setup.sh
    chmod +x trash-setup.sh
    ```
 
