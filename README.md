@@ -1,4 +1,4 @@
-# TRaSH Guides Unraid Media Server Setup
+<!-- # TRaSH Guides Unraid Media Server Setup -->
 
 A standalone Bash script with integrated Flask web GUI for automating the setup and verification of a media server stack on Unraid, following the latest [TRaSH Guides](https://trash-guides.info/) standards.
 
@@ -36,7 +36,7 @@ A standalone Bash script with integrated Flask web GUI for automating the setup 
 
 1. **Download the script:**
    ```bash
-   wget https://raw.githubusercontent.com/jusatoker/unraid-trash-setup/main/trash-setup.sh
+   wget https://raw.githubusercontent.com/Jusatoker/unraid-trash-setup/main/trash-setup.sh
    chmod +x trash-setup.sh
    ```
 
