@@ -88,16 +88,21 @@ check_dependencies() {
         exit 1
     fi
     
-    # Check for pip3
-    if ! command -v pip3 &> /dev/null; then
-        log_error "pip3 is not installed or not in PATH"
+    # Check for pip3 or python3 -m pip
+    if command -v pip3 &> /dev/null; then
+        PIP_CMD="pip3"
+    elif python3 -m pip --version &> /dev/null; then
+        PIP_CMD="python3 -m pip"
+    else
+        log_error "pip3 is not available. Please install pip3 or ensure python3-pip is installed."
+        log_error "On Unraid, you may need to install the NerdPack plugin and enable python3-pip"
         exit 1
     fi
     
     # Install Flask if not present
     if ! python3 -c "import flask" &> /dev/null; then
-        log_info "Installing Flask..."
-        pip3 install flask
+        log_info "Installing Flask using $PIP_CMD..."
+        $PIP_CMD install flask
     fi
     
     log_info "All dependencies satisfied"
