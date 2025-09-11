@@ -381,7 +381,7 @@ CONFIG_TEMPLATE = '''
 def welcome():
     return render_template_string(WELCOME_TEMPLATE)
 
-@app.route('/configure')
+@app.route('/configure', methods=['GET', 'POST'])
 def configure():
     return render_template_string(CONFIG_TEMPLATE, config=setup_state['config'])
 
